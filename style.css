@@ -106,7 +106,9 @@ a:hover img {
   margin-top: 20px;
 }
 
-
+.exhibition-images img:first-of-type {
+  margin-top: 20px;
+}
 
 
 /* NEWSLETTER */
