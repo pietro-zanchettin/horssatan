@@ -47,7 +47,7 @@ a:hover img {
   width: 520px;
   min-height: 100px;
   display: flex;
-  align-items: flex-start;
+  align-items: flex;
   justify-content: center;
 }
 
@@ -55,7 +55,6 @@ a:hover img {
 .current-content {
   display: inline-block;
   text-align: left;
-  margin-top: 0;
 }
 
 .section-title {
