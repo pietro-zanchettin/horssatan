@@ -23,12 +23,20 @@ body {
 a {
   color: #000;
   text-decoration: none;
-  transition: color 0.1s ease-in-out;
+  transition: color 0.15s ease-in-out;
 }
 
 a:hover {
   color: #fff;
   text-decoration: none;
+}
+
+a img {
+  transition: opacity 0.15s ease-in-out;
+}
+
+a:hover img {
+  opacity: 0;
 }
 
 /* AREA CENTRALE */
@@ -156,7 +164,7 @@ a:hover {
 </div>
 
   <div class="current-image">
-  <img src="img.jpg" alt="img" width="600">
+  <a href="#"><img src="imgk.jpg" alt="img" width="600"></a>
 </div>
 
 
@@ -167,9 +175,9 @@ a:hover {
 
   <div class="artists-list">
     <div><a href="#">Helmut Federle</a></div>
-<div><a href="#">Laurie Parsons</a></div>
-<div><a href="#">Uwe Pfeifer</a></div>
-<div><a href="#">Cathy Wilkes</a></div>
+    <div><a href="#">Laurie Parsons</a></div>
+    <div><a href="#">Uwe Pfeifer</a></div>
+    <div><a href="#">Cathy Wilkes</a></div>
   </div>
 
 </div><div class="past">
@@ -185,6 +193,7 @@ a:hover {
   </div>
 
 </div>
+
 
 
 
