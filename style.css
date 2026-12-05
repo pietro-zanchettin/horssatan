@@ -34,26 +34,9 @@ a:hover img {
 }
 
 /* AREA CENTRALE */
-.center-wrapper {
-  width: 100%;
-  display: flex;
-  justify-content: center;
-  margin-top: 20px;
-  margin-bottom: 0;
-}
-
-/* RIQUADRO GRANDE */
-.current-box {
-  width: 520px;
-  min-height: 100px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-/* TESTO DENTRO IL RIQUADRO */
-.current-content {
-  display: inline-block;
+.current {
+  width: fit-content;
+  margin: 20px auto 0;
   text-align: left;
 }
 
