@@ -55,6 +55,7 @@ a:hover img {
 .current-content {
   display: inline-block;
   text-align: left;
+  margin-top: 0;
 }
 
 .section-title {
