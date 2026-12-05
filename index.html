@@ -74,6 +74,32 @@ a:hover {
   max-width: 100%;
   height: auto;
 }
+
+/* ARTISTS */
+.artists {
+  width: 1000px;
+  margin-top: 40px;
+}
+
+.artists-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  max-width: 650px;
+}
+
+/* MOBILE */
+@media (max-width: 700px) {
+
+  .artists {
+    width: 100%;
+  }
+
+  .artists-list {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 4px;
+  }
+
+}
   
 /* PAST EXHIBITIONS */
 .past {
@@ -134,17 +160,19 @@ a:hover {
   <img src="img.jpg" alt="img" width="600">
 </div>
 
+
 <!-- ARTISTS -->
-<div class="past">
+<div class="artists">
 
   <div>Artists:</div>
 
-  <div>
-    <a href="#">Helmut Federle</a>    <a href="#">Laurie Parsons</a>    <a href="#">Uwe Pfeifer</a>    <a href="#">Cathy Wilkes</a> 
+  <div class="artists-list">
+    <div><a href="#">Helmut Federle</a></div>
+<div><a href="#">Laurie Parsons</a></div>
+<div><a href="#">Uwe Pfeifer</a></div>
+<div><a href="#">Cathy Wilkes</a></div>
   </div>
 
-  
-<!-- PAST EXHIBITIONS -->
 </div><div class="past">
 
   <div>Past Exhibitions:</div>
@@ -158,6 +186,7 @@ a:hover {
   </div>
 
 </div>
+
 
 
 
