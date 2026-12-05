@@ -179,7 +179,7 @@ a:hover img {
 }
 
 .exhibition-images img:first-of-type {
-  margin-top: 35px;
+  margin-top: 20px;
 }
 
 @media (max-width: 700px) {
