@@ -103,11 +103,11 @@ a:hover img {
   display: block;
   max-width: 100%;
   height: auto;
-  margin-bottom: 20px;
+  margin-top: 0px;
 }
 
 .exhibition-images img:first-of-type {
-  margin-top: 20px;
+  margin-top: 0px;
 }
 
 
