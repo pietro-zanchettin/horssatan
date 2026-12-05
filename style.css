@@ -1,4 +1,6 @@
 
+/* GENERAL */
+
 * {
   margin: 0;
   padding: 0;
@@ -13,6 +15,9 @@ body {
   color: #000000;
   padding: 10px 20px;
 }
+
+
+/* LINKS */
 
 a {
   color: #000;
@@ -33,15 +38,13 @@ a:hover img {
   opacity: 0;
 }
 
-/* AREA CENTRALE */
+
+/* CURRENT */
+
 .current {
   width: fit-content;
   margin: 20px auto 0;
   text-align: left;
-}
-
-.section-title {
-  margin-bottom: 6px;
 }
 
 .italic {
@@ -60,9 +63,12 @@ a:hover img {
   height: auto;
 }
 
+
 /* ARTISTS */
+
 .artists {
-  width: 1000px;
+  width: 100%;
+  max-width: 1000px;
   margin-top: 40px;
 }
 
@@ -73,21 +79,12 @@ a:hover img {
   row-gap: 4px;
 }
 
-/* MOBILE */
-@media (max-width: 700px) {
-  .artists {
-    width: 100%;
-  }
 
-  .artists-list {
-    grid-template-columns: repeat(2, max-content);
-    column-gap: 30px;
-  }
-}
-  
 /* PAST EXHIBITIONS */
+
 .past {
-  width: 1000px;
+  width: 100%;
+  max-width: 1000px;
   margin-top: 25px;
 }
 
@@ -95,23 +92,26 @@ a:hover img {
   margin-bottom: 4px;
 }
 
-/* MOBILE */
-@media (max-width: 700px) {
 
-  .current-box {
-    width: 100%;
-    min-height: auto;
-  }
+/* EXHIBITION PAGE */
 
-  .past {
-    width: 100%;
-  }
-
+.exhibition-images {
+  margin-top: 20px;
 }
 
-.newsletter {
-  margin-top: 0px;
+.exhibition-images img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 35px;
 }
+
+.exhibition-images img:first-of-type {
+  margin-top: 20px;
+}
+
+
+/* NEWSLETTER */
 
 .newsletter form {
   display: flex;
@@ -130,7 +130,7 @@ a:hover img {
 }
 
 .newsletter input::placeholder {
-  color: 999999;
+  color: #999999;
   opacity: 1;
 }
 
@@ -150,32 +150,14 @@ a:hover img {
   color: white;
 }
 
-.exhibition-images {
-  margin-top: 20px;
-}
 
-.exhibition-images img {
-  display: block;
-  max-width: 100%;
-  height: auto;
-  margin-bottom: 35px;
-}
-
-.exhibition-images img:first-of-type {
-  margin-top: 20px;
-}
+/* MOBILE */
 
 @media (max-width: 700px) {
 
-  .current-box {
-    width: 100%;
-    min-height: auto;
-  }
-
-  .artists,
-  .past,
-  .exhibition-images {
-    width: 100%;
+  .artists-list {
+    grid-template-columns: repeat(2, max-content);
+    column-gap: 30px;
   }
 
 }
