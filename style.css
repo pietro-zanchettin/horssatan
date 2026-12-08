@@ -25,22 +25,19 @@ body {
 a {
   color: #000;
   text-decoration: none;
-  transition: color 0.15s ease-in-out;
 }
 
 a:hover {
   color: #fff;
-  text-decoration: none;
 }
 
 a img {
-  transition: opacity 0.15s ease-in-out;
+  opacity: 1;
 }
 
 a:hover img {
   opacity: 0;
 }
-
 
 /* CURRENT */
 
