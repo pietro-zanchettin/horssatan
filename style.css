@@ -27,7 +27,7 @@ a {
   text-decoration: none;
 }
 
-a:hover {
+a:not(.black-hover):hover {
   color: #fff;
 }
 
