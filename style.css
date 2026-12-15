@@ -16,7 +16,7 @@ body {
 }
 
 .header {
-  margin-bottom: 20px;
+  margin-bottom: 0px;
 }
 
 
@@ -43,7 +43,7 @@ a:hover img {
 
 .current {
   width: fit-content;
-  margin: 0px auto 0;
+  margin: 20px auto 0;
   text-align: left;
 }
 
