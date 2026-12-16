@@ -36,13 +36,6 @@ a.black-hover:hover {
   color: #000000;
 }
 
-a img {
-  opacity: 1;
-}
-
-a:hover img {
-  opacity: 0;
-}
 
 /* CURRENT */
 
