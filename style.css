@@ -145,6 +145,10 @@ a.black-hover:hover {
 
 @media (max-width: 700px) {
 
+  body {
+    padding: 10px;
+  }
+
   .artists-list {
     grid-template-columns: repeat(2, max-content);
     column-gap: 30px;
