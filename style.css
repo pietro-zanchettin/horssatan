@@ -41,6 +41,7 @@ a.black-hover:hover {
 
 .current {
   width: fit-content;
+  max-width: 1200px;
   margin: 20px auto 0;
   text-align: left;
 }
