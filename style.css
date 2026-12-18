@@ -32,7 +32,8 @@ body {
 }
 
 .comic {
-  font-family: "Comic Sans MS", "Comic Sans", serif;
+  font-family: "Comic Sans Web", cursive;
+  font-size: 14px;
 }
 
 
