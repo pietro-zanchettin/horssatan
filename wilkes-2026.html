@@ -40,7 +40,13 @@
   <img src="https://www.galeriebuchholz.de/wp-content/uploads/2025/09/20_MK031225_9-1500x1188.webp" width="900">
 
   
-  
+  <script>
+fetch('/horssatan/header.html')
+  .then(response => response.text())
+  .then(data => {
+    document.getElementById('header').innerHTML = data;
+  });
+</script>
   
   
 
