@@ -20,8 +20,7 @@ body {
 }
 
 .comic {
-  font-family: "Comic Sans MS", cursive !important;
-  color: red !important;
+  font-family: "Comic Sans MS", "Comic Sans", cursive;
 }
 
 
