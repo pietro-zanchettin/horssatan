@@ -22,13 +22,13 @@ body {
   font-family: "Times New Roman", Times, serif;
   font-size: 15px;
   line-height: 1.2;
-  background: #ffffff;
-  color: #000000;
+  background: #fff;
+  color: #000;
   padding: 10px 10px 10px 20px;
 }
 
 .header {
-  margin-bottom: 0px;
+  margin-bottom: 0;
 }
 
 .comic {
@@ -45,7 +45,7 @@ a {
 }
 
 a:not(.black-hover):hover {
-  color: #cccccc;
+  color: #7f7f7f;
 }
 
 a.black-hover,
