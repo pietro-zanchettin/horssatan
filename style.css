@@ -45,7 +45,7 @@ a {
 }
 
 a:not(.black-hover):hover {
-  color: #7f7f7f;
+  color: #cccccc;
 }
 
 a.black-hover,
