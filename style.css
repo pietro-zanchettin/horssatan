@@ -31,6 +31,13 @@ body {
   margin-bottom: 0;
 }
 
+.header img {
+  display: inline-block;
+  width: auto;
+  height: 12px;
+  vertical-align: -1px;
+}
+
 .comic {
   font-family: "Comic Sans Web", monospace;
 }
