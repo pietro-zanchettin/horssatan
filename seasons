@@ -1,0 +1,252 @@
+<html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SEASONS</title>
+
+<style>
+/* GENERAL */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 14px;
+  line-height: 1.15;
+  background: #ffffff;
+  color: #000000;
+  padding: 5px 10px 10px 20px;
+}
+
+
+/* HEADER */
+
+.header {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  width: 100%;
+}
+
+.header-item {
+  font-family: "Arial Rounded MT Bold", sans-serif;
+  font-size: 18px;
+  font-weight: normal;
+  text-align: left;
+}
+
+
+/* MAIN CONTENT */
+
+.content {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  width: 100%;
+  margin-top: 80px;
+}
+
+.column {
+  text-align: center;
+}
+
+
+/* EXHIBITIONS */
+
+.section-title {
+  margin-bottom: 20px;
+}
+
+.exhibition {
+  margin-bottom: 22px;
+}
+
+.past-title {
+  margin-top: 58px;
+  margin-bottom: 20px;
+}
+
+
+/* ARTISTS */
+
+.artist-list p {
+  margin-bottom: 20px;
+}
+
+
+/* CONTACTS */
+
+.contacts p {
+  margin-bottom: 20px;
+}
+
+
+/* LINKS */
+
+a {
+  color: #000000;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #7f7f7f;
+}
+
+
+/* MOBILE */
+
+@media screen and (max-width: 700px) {
+
+  body {
+    padding: 15px 16px;
+  }
+
+  .header {
+    display: block;
+  }
+
+  .header-item:not(:first-child) {
+    display: none;
+  }
+
+  .content {
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+    margin-top: 65px;
+  }
+
+  .empty {
+    display: none;
+  }
+
+  .column {
+    width: 100%;
+  }
+
+  .past-title {
+    margin-top: 45px;
+  }
+
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="header">
+
+  <div class="header-item">SEASONS</div>
+  <div class="header-item">SEASONS</div>
+  <div class="header-item">SEASONS</div>
+  <div class="header-item">SEASONS</div>
+
+</header>
+
+
+<!-- MAIN CONTENT -->
+
+<main class="content">
+
+  <!-- COLUMN 1: EMPTY -->
+
+  <div class="column empty"></div>
+
+
+  <!-- COLUMN 2: EXHIBITIONS -->
+
+  <section class="column exhibitions">
+
+    <p class="section-title">Current Exhibition:</p>
+
+    <div class="exhibition">
+      Michael Snow<br>
+      <i>La région centrale</i><br>
+      January 8–March 24, 2026<br>
+      <strong>Opening Reception: January 8, 5–9 PM</strong>
+    </div>
+
+
+    <p class="section-title past-title">Past Exhibitions:</p>
+
+    <div class="exhibition">
+      Helmut Federle<br>
+      <i>Paintings</i><br>
+      November 6–December 19, 2025
+    </div>
+
+    <div class="exhibition">
+      Cathy Wilkes<br>
+      <i>Epitomes of the Same</i><br>
+      September 9–October 28, 2025
+    </div>
+
+    <div class="exhibition">
+      <i>Art: An Illusion</i><br>
+      May 2–July 15, 2025
+    </div>
+
+  </section>
+
+
+  <!-- COLUMN 3: ARTISTS -->
+
+  <section class="column artists">
+
+    <p class="section-title">Artists:</p>
+
+    <div class="artist-list">
+      <p><a href="#">Helmut Federle</a></p>
+      <p>Laurie Parsons</p>
+      <p>Uwe Pfeifer</p>
+      <p>Cathy Wilkes</p>
+    </div>
+
+  </section>
+
+
+  <!-- COLUMN 4: CONTACTS -->
+
+  <section class="column contacts">
+
+    <p>
+      Via Mazzanti 4<br>
+      IT-37050 Verona
+    </p>
+
+    <p>
+      Opening Hours: Thu–Sat 2–6 PM<br>
+      and by Appointment
+    </p>
+
+    <p>
+      <a href="mailto:mail@seasonsgallery.it">
+        mail@seasonsgallery.it
+      </a>
+    </p>
+
+    <p>
+      <a href="tel:+393911770040">
+        +39 3911770040
+      </a>
+    </p>
+
+    <p>
+      <a href="#">Instagram</a>
+    </p>
+
+    <p>
+      <a href="#">Newsletter</a>
+    </p>
+
+  </section>
+
+</main>
+
+
+
+</body></html>
