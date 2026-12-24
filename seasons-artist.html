@@ -1,0 +1,223 @@
+<html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>SEASONS</title>
+
+  <style>
+    /* GENERAL */
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Arial", sans-serif;
+      font-size: 13px;
+      line-height: 1.15;
+      background: #ffffff;
+      color: #000000;
+      padding: 5px 10px 10px 20px;
+    }
+
+
+    /* HEADER */
+
+    .header {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      width: 100%;
+    }
+
+    .header-item {
+      font-family: "Arial Rounded MT Bold", sans-serif;
+      font-size: 15px;
+      font-weight: normal;
+      text-align: left;
+    }
+
+
+    /* MAIN CONTENT */
+
+    .content {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      width: 100%;
+      margin-top: 80px;
+    }
+
+    .column {
+      text-align: center;
+    }
+
+
+    /* EXHIBITIONS */
+
+    .section-title {
+      margin-bottom: 20px;
+    }
+
+    .exhibition {
+      margin-bottom: 20px;
+    }
+
+    .past-title {
+      margin-top: 80px;
+      margin-bottom: 20px;
+    }
+
+
+    /* ARTISTS */
+
+    .artist-list p {
+      margin-bottom: 20px;
+    }
+
+
+    /* CONTACTS */
+
+    .contacts p {
+      margin-bottom: 20px;
+    }
+
+
+    /* LINKS */
+
+    a {
+      color: #000000;
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: #7f7f7f;
+    }
+
+    a.black-hover,
+    a.black-hover:hover {
+      color: #000000;
+    }
+
+
+    /* MOBILE */
+
+    @media screen and (max-width: 700px) {
+
+      body {
+        padding: 5px;
+      }
+
+      .header {
+        display: block;
+      }
+
+      .header-item:not(:first-child) {
+        display: none;
+      }
+
+      .content {
+        display: flex;
+        flex-direction: column;
+        gap: 45px;
+        margin-top: 65px;
+      }
+
+      .empty {
+        display: none;
+      }
+
+      .column {
+        width: 100%;
+      }
+
+      .past-title {
+        margin-top: 65px;
+      }
+
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <header class="header">
+
+    <div class="header-item"><a href="#" class="black-hover">SEASONS</a></div>
+    <div class="header-item"><a href="#" class="black-hover">SEASONS</a></div>
+    <div class="header-item"><a href="#" class="black-hover">SEASONS</a></div>
+    <div class="header-item"><a href="#" class="black-hover">SEASONS</a></div>
+
+  </header>
+
+
+  <!-- MAIN CONTENT -->
+
+  <main class="content">
+
+    <!-- COLUMN 1: EMPTY -->
+
+    <div class="column empty"></div>
+
+
+    <!-- COLUMN 2: EXHIBITIONS -->
+
+    <section class="column exhibitions">
+
+    </section>
+
+
+    <!-- COLUMN 3: ARTISTS -->
+
+    <section class="column artists">
+
+      <p><strong>Michael Krebber</strong></p>
+
+      <div class="artist-list">
+
+        <p>B. 1954 in Cologne</p>
+
+        <p>Gallery Exhibitions:</p>
+
+        <p>2025</p>
+        <p><a href="#">Michael Krebber</a></p>
+        <p>2023</p>
+
+        
+        <p><a href="#"><i>Esprit de Corps</i></a></p>
+        <p><a href="#">Lutz Bacher, Isa Genzken, Anne Imhof, Michael Krebber, Henrik Olesen, Josephine Pryde <i>Critical Melancholia</i></a></p>
+
+      </div>
+
+    </section>
+
+
+    <!-- COLUMN 4: CONTACTS -->
+
+    <section class="column contacts">
+
+      <p>
+        Via Mazzanti 4, IT-37050 Verona<br>
+        Opening Hours: Thu–Sat 2–6 PM<br>
+        and by Appointment
+      </p>
+
+      <p>
+        <a href="mailto:mail@seasonsgallery.it">mail@seasonsgallery.it</a><br>
+        +39 3911770000
+      </p>
+
+      <p>
+        <a href="#">Instagram</a><br>
+        <a href="#">Newsletter</a>
+      </p>
+
+    </section>
+
+  </main>
+
+
+
+</body></html>
