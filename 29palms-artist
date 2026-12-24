@@ -1,0 +1,187 @@
+<html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>29 Palms</title>
+
+  <style>
+    /* GENERAL */
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Times New Roman", Times, serif;
+      font-size: 14px;
+      line-height: 1.15;
+      background: #ffffff;
+      color: #000000;
+      padding: 0 10px 0 20px;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      min-height: 100dvh;
+    }
+
+
+    /* HEADER */
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 5px 10px 0 20px;
+  background: #ffffff;
+}
+
+    .title {
+      font-family: Helvetica, Arial, sans-serif;
+      font-size: 13px;
+      font-weight: bold;
+      line-height: 1;
+      text-align: center;
+      margin-top: 0px;
+    }
+
+
+    /* MAIN CONTENT */
+
+    .content {
+      padding-top: calc(50vh - 11px);
+      padding-bottom: 70px;
+    }
+
+    .block:not(:last-child) {
+      margin-bottom: 16px;
+    }
+
+    .label,
+    .opening {
+      font-family: Helvetica, Arial, sans-serif;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+
+    /* CONTACTS */
+
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 16px 10px 0 20px;
+background: #fff;
+}
+
+    .contacts {
+      text-align: center;
+      font-style: normal;
+    }
+
+    .bottom-title {
+      line-height: 1.15;
+      margin: 0 0 5px;
+    }
+
+
+    /* LINKS */
+
+    a {
+      color: #000000;
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: #7f7f7f;
+    }
+
+a.black-hover,
+a.black-hover:hover {
+  color: #000000;
+}
+
+
+    /* MOBILE */
+
+    @media screen and (max-width: 700px) {
+
+      .content {
+        padding-top: calc(50vh - 14px);
+      }
+
+    }
+  </style>
+</head>
+
+
+<body>
+
+  <!-- HEADER -->
+
+  <header>
+
+    <h1 class="title"><a class="black-hover" href="#">29 Palms</a></h1>
+
+  </header>
+
+
+  <!-- MAIN CONTENT -->
+
+  <main class="content">
+
+    <!-- CURRENT EXHIBITION -->
+
+<p>
+  <strong class="label">Michael Krebber</strong><br>
+  B. 1954 in Cologne
+</p>
+
+<br><p class="section-title">
+  <strong class="label">Gallery Exhibitions:</strong>
+</p>
+
+<p>2025 <a href="#">Michael Krebber</a></p>
+<p>2023 <a href="#">Michael Krebber <i>Esprit de Corps</i></a></p>
+<p>2023 <a href="#">Lutz Bacher, Isa Genzken, Anne Imhof, Michael Krebber, Henrik Olesen, Josephine Pryde <i>Critical Melancholia</i></a></p><br><strong class="label"><a href="#">CV</a></strong>
+
+    
+
+
+    
+
+    
+
+
+    
+
+    
+
+  </main>
+
+
+  <!-- CONTACTS -->
+
+  <footer>
+
+    <address class="contacts">
+
+      Via Mazzanti 4, IT-37050 Verona <a href="mailto:mail@horssatan.it">mail@29palms.it</a> +39 3911770000 Opening Hours: Thu–Sat 2–6 PM and by Appointment <a href="#">Instagram</a> <a href="#">Newsletter</a>
+
+    </address>
+
+    <p class="title bottom-title"><a class="black-hover" href="#">29 Palms</a></p>
+
+  </footer>
+
+
+
+
+
+
+
+</body></html>
