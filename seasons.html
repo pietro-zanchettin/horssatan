@@ -5,6 +5,7 @@
 <title>SEASONS</title>
 
 <style>
+
 /* GENERAL */
 
 * {
@@ -14,7 +15,7 @@
 }
 
 body {
-  font-family: "Arial", sans-serif;
+  font-family: Arial, sans-serif;
   font-size: 13px;
   line-height: 1.15;
   background: #ffffff;
@@ -35,11 +36,10 @@ body {
   font-family: "Arial Rounded MT Bold", sans-serif;
   font-size: 15px;
   font-weight: normal;
-  text-align: left;
 }
 
 
-/* MAIN CONTENT */
+/* CONTENT */
 
 .content {
   display: grid;
@@ -53,33 +53,14 @@ body {
 }
 
 
-/* EXHIBITIONS */
+/* SECTIONS */
 
-.section-title {
+.section {
   margin-bottom: 20px;
 }
 
-.exhibition {
-  margin-bottom: 20px;
-}
-
-.past-title {
+.past {
   margin-top: 80px;
-  margin-bottom: 20px;
-}
-
-
-/* ARTISTS */
-
-.artist-list p {
-  margin-bottom: 20px;
-}
-
-
-/* CONTACTS */
-
-.contacts p {
-  margin-bottom: 20px;
 }
 
 
@@ -131,15 +112,18 @@ a.black-hover:hover {
     width: 100%;
   }
 
-  .past-title {
+  .past {
     margin-top: 65px;
   }
 
 }
+
 </style>
 </head>
 
+
 <body>
+
 
 <!-- HEADER -->
 
@@ -157,6 +141,7 @@ a.black-hover:hover {
 
 <main class="content">
 
+
   <!-- COLUMN 1: EMPTY -->
 
   <div class="column empty"></div>
@@ -164,83 +149,56 @@ a.black-hover:hover {
 
   <!-- COLUMN 2: EXHIBITIONS -->
 
-  <section class="column exhibitions">
-
-    <p class="section-title">Current Exhibition:</p>
-
-    <div class="exhibition"><a href="#">
-      Michael Snow<br>
-      <i>La région centrale</i><br>
-      January 8–March 24, 2026<br>
-</a>
-      <strong>Opening Reception: January 8, 5–9 PM</strong>
-    </div>
-
-
-    <p class="section-title past-title">Past Exhibitions:</p>
-
-    <div class="exhibition"><a href="#">
-      Helmut Federle<br>
-      <i>Paintings</i><br>
-      November 6–December 19, 2025
-    </a></div>
-
-    <div class="exhibition"><a href="#">
-      Cathy Wilkes<br>
-      <i>Epitomes of the Same</i><br>
-      September 9–October 28, 2025
-    </a></div>
-
-    <div class="exhibition"><a href="#">
-      <i>Art: An Illusion</i><br>
-      May 2–July 15, 2025
-    </a></div>
-
-  </section>
+  <div class="column empty"></div>
 
 
   <!-- COLUMN 3: ARTISTS -->
 
-  <section class="column artists">
+  <section class="column">
 
-    <p class="section-title">Artists:</p>
+    <div class="section"><strong>Michael Krebber</strong><br>B. 1954 in Cologne</div>
 
-    <div class="artist-list">
-      <p><a href="seasons-artist.html">Helmut Federle</a></p>
-      <p><a href="#">Laurie Parsons</a></p>
-      <p><a href="#">Uwe Pfeifer</a></p>
-      <p><a href="#">Cathy Wilkes</a></p>
-    </div>
+    <div class="section">Gallery Exhibitions:</div>
+
+    <div class="section">2025</div>
+
+    <div class="section"><a href="#">Michael Krebber</a></div>
+    
+    <div class="section">2023</div>
+
+    <div class="section"><a href="#"><i>Esprit de Corps</i></a></div>
+    
+    <div class="section"><a href="#">Lutz Bacher, Isa Genzken, Anne Imhof, Michael Krebber, Henrik Olesen, Josephine Pryde <i>Critical Melancholia</i></a></div>
+    
+    <div class="section"><a href="#"><strong>CV</strong></a></div>
 
   </section>
 
 
   <!-- COLUMN 4: CONTACTS -->
 
-  <section class="column contacts">
+  <section class="column">
 
-    <p>
-      Via Mazzanti 4, IT-37050 Verona
-    <br>Opening Hours: Thu–Sat 2–6 PM<br>and by Appointment</p>
+    <div class="section">
+      Via Mazzanti 4, IT-37050 Verona<br>
+      Opening Hours: Thu–Sat 2–6 PM<br>
+      and by Appointment
+    </div>
 
-    <p>
-      <a href="mailto:mail@seasonsgallery.it">
-        mail@seasonsgallery.it
-      </a>
-   <br>
-        +39 3911770000
-    <p></p><p></p>
-      <a href="#">Instagram</a>
-   <br>
+    <div class="section">
+      <a href="mailto:mail@seasonsgallery.it">mail@seasonsgallery.it</a><br>
+      +39 3911770000
+    </div>
+
+    <div class="section">
+      <a href="#">Instagram</a><br>
       <a href="#">Newsletter</a>
-    </p>
+    </div>
 
   </section>
 
+
 </main>
-
-
-
 
 
 
