@@ -1,0 +1,191 @@
+<html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>29 Palms</title>
+
+  <style>
+    /* GENERAL */
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Times New Roman", Times, serif;
+      font-size: 14px;
+      line-height: 1.15;
+      background: #ffffff;
+      color: #000000;
+      padding: 0 10px 5px 20px;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      min-height: 100dvh;
+    }
+
+
+    /* HEADER */
+
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      padding: 5px 10px 5px 20px;
+      background: #ffffff;
+    }
+
+    .title {
+      font-family: Helvetica, Arial, sans-serif;
+      font-size: 13px;
+      font-weight: bold;
+      line-height: 1;
+      text-align: center;
+      margin-top: 0;
+    }
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+img:not(:first-child) {
+  margin-top: 10px;
+}
+
+
+    /* MAIN CONTENT */
+
+    .content {
+      padding-top: calc(50vh - 11px);
+      padding-bottom: 70px;
+    }
+
+    .block:not(:last-child) {
+      margin-bottom: 16px;
+    }
+
+    .label,
+    .opening {
+      font-family: Helvetica, Arial, sans-serif;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+
+    /* CONTACTS */
+
+    footer {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 5px 10px 0 20px;
+      background: #fff;
+    }
+
+    .contacts {
+      text-align: center;
+      font-style: normal;
+    }
+
+    .bottom-title {
+      line-height: 1.15;
+      margin: 0 0 5px;
+    }
+
+
+    /* LINKS */
+
+    a {
+      color: #000000;
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: #7f7f7f;
+    }
+
+    a.black-hover,
+    a.black-hover:hover {
+      color: #000000;
+    }
+
+
+    /* MOBILE */
+
+    @media screen and (max-width: 700px) {
+
+      .content {
+        padding-top: calc(50vh - 14px);
+      }
+
+    }
+  </style>
+</head>
+
+
+<body>
+
+  <!-- HEADER -->
+
+  <header>
+
+    <h1 class="title"><a class="black-hover" href="29palms.html">29 Palms</a></h1>
+
+  </header>
+
+
+  <!-- MAIN CONTENT -->
+
+  <main class="content">
+
+    <!-- CURRENT EXHIBITION -->
+
+    <section class="block">
+  <p>Michael Snow <i>La région centrale</i> January 8–March 24, 2026</p>
+</section>
+<section class="block">
+  <p><a href="#">Press Release</a></p><p><a href="#">Checklist</a></p>
+</section><section class="block">
+
+  <img src="https://www.galeriebuchholz.de/wp-content/uploads/2025/09/11_MK031225_8-1500x1196.webp" width="900px" alt="">
+  <img src="https://www.galeriebuchholz.de/wp-content/uploads/2025/09/20_MK031225_9-1500x1188.webp" width="900px" alt="">
+  
+
+</section>
+
+
+    
+
+    
+
+
+    
+
+    
+
+  </main>
+
+
+  <!-- CONTACTS -->
+
+  <footer>
+
+    <address class="contacts">
+
+      Via Mazzanti 4, IT-37050 Verona <a href="mailto:mail@horssatan.it">mail@29palms.it</a> +39 3911770000 Opening Hours: Thu–Sat 2–6 PM and by Appointment <a href="#">Instagram</a> <a href="#">Newsletter</a>
+
+    </address>
+
+    <p class="title bottom-title"><a class="black-hover" href="29palms.html">29 Palms</a></p>
+
+  </footer>
+
+
+
+</body></html>
