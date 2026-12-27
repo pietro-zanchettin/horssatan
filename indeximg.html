@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hors Satan</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="header"></div>
+
+<!-- CURRENT -->
+<div class="current">
+
+  <div>Current:</div>
+  <a href="exhibition.html">
+    <div>Alexander Snow</div>
+    <div class="italic">Die Zentralregion</div>
+    <div>January 8–March 24, 2026</div>
+  </a>
+  <div><strong>Opening Reception: January 8, 5–9 PM</strong></div>
+
+</div>
+
+  <div class="current-image">
+  <img src="img.jpg" alt="img" width="800"></a>
+</div>
+
+
+<!-- ARTISTS -->
+<div class="artists">
+
+  <div>Artists:</div>
+
+  <div class="artists-list">
+    <div><a href="artist.html">Helmut Monk</a></div>
+    <div><a href="artist.html">Juliette Parsons</a></div>
+    <div><a href="artist.html">Otto Pfeifer</a></div>
+    <div><a href="artist.html">Katharina Wilkes</a></div>
+  </div>
+
+</div>
+
+  
+<!-- PAST EXHIBITIONS -->
+<div class="past">
+
+  <div>Past Exhibitions:</div>
+
+  <div>
+    <a href="exhibition.html">Helmut Monk&emsp;<span class="italic">Paintings</span>&emsp;November 6–December 19, 2025</a>
+  </div>
+
+  <div>
+    <a href="exhibition.html">Katharina Wilkes&emsp;<span class="italic">Epitomes of the Same</span>&emsp;September 9–October 28, 2025</a>
+  </div>
+
+   <div>
+    <a href="exhibition.html"><span class="italic">Art: An Illusion</span>&emsp;May 2–July 15, 2025</a>
+  </div>
+  
+</div>
+
+<script>
+fetch('/horssatan/header.html')
+  .then(response => response.text())
+  .then(data => {
+    document.getElementById('header').innerHTML = data;
+  });
+</script>
+
+
+
+
+
+</body></html>
