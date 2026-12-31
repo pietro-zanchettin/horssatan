@@ -98,7 +98,7 @@ a.black-hover:hover {
 .artists-list {
   display: grid;
   grid-template-columns: repeat(4, max-content);
-  column-gap: 60px;
+  column-gap: 30px;
   row-gap: 4px;
 }
 
